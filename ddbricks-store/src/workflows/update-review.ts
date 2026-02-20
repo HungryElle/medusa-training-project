@@ -1,0 +1,23 @@
+import {
+    createWorkflow,
+    WorkflowResponse,
+} from "@medusajs/framework/workflows-sdk"
+import { updateReviewsStep } from "./steps/update-review"
+
+export type UpdateReviewInput = {
+    id: string
+    stars: number
+    title: string
+    content: string
+}[]
+
+export const updateReviewWorkflow = createWorkflow(
+    "update-review",
+    (input: UpdateReviewInput) => {
+        const reviews = updateReviewsStep(input)
+
+        return new WorkflowResponse({
+            reviews,
+        })
+    }
+)

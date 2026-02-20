@@ -1,0 +1,449 @@
+
+> medusa-next@1.0.3 dev
+> next dev --turbopack -p 8000 -p 8000
+
+   ▲ Next.js 15.3.9 (Turbopack)
+   - Local:        http://localhost:8000
+   - Network:      http://10.10.208.3:8000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Compiled middleware in 92ms
+ ✓ Ready in 819ms
+ ○ Compiling /[countryCode]/store ...
+ ✓ Compiled /[countryCode]/store in 2.1s
+Initiating Medusa client with default headers:
+ {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Initiating Medusa client with default headers:
+ {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Performing request to:
+ URL: http://localhost:9000/store/regions
+ Headers: {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Performing request to:
+ URL: http://localhost:9000/store/customers/me?fields=%2Aorders
+ Headers: {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Received response with status 401
+
+Performing request to:
+ URL: http://localhost:9000/store/regions
+ Headers: {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Performing request to:
+ URL: http://localhost:9000/store/locales
+ Headers: {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Performing request to:
+ URL: http://localhost:9000/store/collections?fields=%2Aproducts&limit=100&offset=0
+ Headers: {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Received response with status 200
+
+Received response with status 200
+
+Performing request to:
+ URL: http://localhost:9000/store/products?limit=100&offset=0&region_id=reg_01KH5X9KFX134PRYQAR9J2GCPY&fields=%2Avariants.calculated_price%2C%2Bvariants.inventory_quantity%2C%2Avariants.images%2C%2Bmetadata%2C%2Btags%2C&order=created_at
+ Headers: {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Received response with status 404
+
+Received response with status 200
+
+Performing request to:
+ URL: http://localhost:9000/store/product-categories?fields=%2Acategory_children%2C%20%2Aproducts%2C%20%2Aparent_category%2C%20%2Aparent_category.parent_category&limit=100
+ Headers: {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Received response with status 200
+
+Received response with status 200
+
+ GET /dk/store 200 in 2853ms
+ │ GET http://localhost:9000/store/customers/me?fields=%2Aorders 401 in 54ms (cache skip)
+ │ │ Cache skipped reason: (cache-control: no-cache (hard refresh))
+ │ GET http://localhost:9000/store/regions 200 in 65ms (cache hit)
+ │ GET http://localhost:9000/store/regions 200 in 7ms (cache hit)
+ │ GET http://localhost:9000/store/locales 404 in 51ms (cache skip)
+ │ │ Cache skipped reason: (cache-control: no-cache (hard refresh))
+ │ GET http://localhost:9000/store/collections?fields=%2Aproducts&limit=100&offset=0 200 in 91ms (cache hit)
+ │ GET http://localhost:9000/store/products?limit=100&offset=0&region_id=reg_01KH5X9KFX134PRYQAR9J2GCPY&fields=%2Avariants.calculated_price%2C%2Bvariants.inventory_quantity%2C%2Avariants.images%2C%2Bmetadata%2C%2Btags%2C&order=created_at 200 in 84ms (cache hit)
+ │ GET http://localhost:9000/store/product-categories?fields=%2Acategory_children%2C%20%2Aproducts%2C%20%2Aparent_category%2C%20%2Aparent_category.parent_category&limit=100 200 in 34ms (cache hit)
+ ○ Compiling /_not-found/page ...
+ ✓ Compiled /_not-found/page in 1206ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 1235ms
+Performing request to:
+ URL: http://localhost:9000/store/customers/me?fields=%2Aorders
+ Headers: {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Performing request to:
+ URL: http://localhost:9000/store/products?limit=100&offset=0&region_id=reg_01KH5X9KFX134PRYQAR9J2GCPY&fields=%2Avariants.calculated_price%2C%2Bvariants.inventory_quantity%2C%2Avariants.images%2C%2Bmetadata%2C%2Btags%2C&order=created_at
+ Headers: {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Received response with status 200
+
+Received response with status 401
+
+Performing request to:
+ URL: http://localhost:9000/store/regions
+ Headers: {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Performing request to:
+ URL: http://localhost:9000/store/locales
+ Headers: {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Performing request to:
+ URL: http://localhost:9000/store/collections?fields=%2Aproducts&limit=100&offset=0
+ Headers: {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Received response with status 200
+
+Received response with status 200
+
+Performing request to:
+ URL: http://localhost:9000/store/product-categories?fields=%2Acategory_children%2C%20%2Aproducts%2C%20%2Aparent_category%2C%20%2Aparent_category.parent_category&limit=100
+ Headers: {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Received response with status 200
+
+Received response with status 404
+
+ GET /dk/store 200 in 523ms
+ │ GET http://localhost:9000/store/products?limit=100&offset=0&region_id=reg_01KH5X9KFX134PRYQAR9J2GCPY&fields=%2Avariants.calculated_price%2C%2Bvariants.inventory_quantity%2C%2Avariants.images%2C%2Bmetadata%2C%2Btags%2C&order=created_at 200 in 1ms (cache hit)
+ │ GET http://localhost:9000/store/customers/me?fields=%2Aorders 401 in 25ms (cache skip)
+ │ │ Cache skipped reason: (cache-control: no-cache (hard refresh))
+ │ GET http://localhost:9000/store/regions 200 in 1ms (cache hit)
+ │ GET http://localhost:9000/store/collections?fields=%2Aproducts&limit=100&offset=0 200 in 1ms (cache hit)
+ │ GET http://localhost:9000/store/product-categories?fields=%2Acategory_children%2C%20%2Aproducts%2C%20%2Aparent_category%2C%20%2Aparent_category.parent_category&limit=100 200 in 0ms (cache hit)
+ │ GET http://localhost:9000/store/locales 404 in 40ms (cache skip)
+ │ │ Cache skipped reason: (cache-control: no-cache (hard refresh))
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 709ms
+Initiating Medusa client with default headers:
+ {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Performing request to:
+ URL: http://localhost:9000/store/customers/me?fields=%2Aorders
+ Headers: {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Performing request to:
+ URL: http://localhost:9000/store/products?limit=100&offset=0&region_id=reg_01KH5X9KFX134PRYQAR9J2GCPY&fields=%2Avariants.calculated_price%2C%2Bvariants.inventory_quantity%2C%2Avariants.images%2C%2Bmetadata%2C%2Btags%2C&order=created_at
+ Headers: {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Received response with status 401
+
+Performing request to:
+ URL: http://localhost:9000/store/regions
+ Headers: {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Performing request to:
+ URL: http://localhost:9000/store/locales
+ Headers: {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Performing request to:
+ URL: http://localhost:9000/store/collections?fields=%2Aproducts&limit=100&offset=0
+ Headers: {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Received response with status 200
+
+Received response with status 404
+
+Received response with status 200
+
+Performing request to:
+ URL: http://localhost:9000/store/product-categories?fields=%2Acategory_children%2C%20%2Aproducts%2C%20%2Aparent_category%2C%20%2Aparent_category.parent_category&limit=100
+ Headers: {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+Received response with status 200
+
+Received response with status 200
+
+ GET /dk/store 200 in 340ms
+ │ GET http://localhost:9000/store/customers/me?fields=%2Aorders 401 in 13ms (cache skip)
+ │ │ Cache skipped reason: (cache-control: no-cache (hard refresh))
+ │ GET http://localhost:9000/store/regions 200 in 24ms (cache skip)
+ │ │ Cache skipped reason: (cache-control: no-cache (hard refresh))
+ │ GET http://localhost:9000/store/locales 404 in 41ms (cache skip)
+ │ │ Cache skipped reason: (cache-control: no-cache (hard refresh))
+ │ GET http://localhost:9000/store/collections?fields=%2Aproducts&limit=100&offset=0 200 in 52ms (cache skip)
+ │ │ Cache skipped reason: (cache-control: no-cache (hard refresh))
+ │ GET http://localhost:9000/store/product-categories?fields=%2Acategory_children%2C%20%2Aproducts%2C%20%2Aparent_category%2C%20%2Aparent_category.parent_category&limit=100 200 in 17ms (cache skip)
+ │ │ Cache skipped reason: (cache-control: no-cache (hard refresh))
+ │ GET http://localhost:9000/store/products?limit=100&offset=0&region_id=reg_01KH5X9KFX134PRYQAR9J2GCPY&fields=%2Avariants.calculated_price%2C%2Bvariants.inventory_quantity%2C%2Avariants.images%2C%2Bmetadata%2C%2Btags%2C&order=created_at 200 in 159ms (cache skip)
+ │ │ Cache skipped reason: (cache-control: no-cache (hard refresh))
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 574ms
+Initiating Medusa client with default headers:
+ {
+  "accept": "application/json",
+  "content-type": "application/json",
+  "x-publishable-api-key": "pk_e7c2bc97d4961373af09e86d4388ed203fe2ed2d7cef5262a70ac20dbf2490c4",
+  "authorization": "<REDACTED>"
+}
+
+ ○ Compiling /[countryCode]/products/[handle] ...
+ ✓ Compiled /[countryCode]/products/[handle] in 1035ms
+ ⨯ ./src/lib/data/cookies.ts:2:1
+Ecmascript file had an error
+[0m [90m 1 |[39m [36mimport[39m [32m"server-only"[39m[0m
+[0m[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m { cookies [36mas[39m nextCookies } [36mfrom[39m [32m"next/headers"[39m[0m
+[0m [90m   |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[0m
+[0m [90m 3 |[39m[0m
+[0m [90m 4 |[39m [36mexport[39m [36mconst[39m getAuthHeaders [33m=[39m [36masync[39m ()[33m:[39m [33mPromise[39m[33m<[39m[0m
+[0m [90m 5 |[39m   { authorization[33m:[39m string } [33m|[39m {}[0m
+
+You're importing a component that needs "next/headers". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+
+
+
+
+
+./src/lib/data/cookies.ts:1:1
+Ecmascript file had an error
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [32m"server-only"[39m[0m
+[0m [90m   |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[0m
+[0m [90m 2 |[39m [36mimport[39m { cookies [36mas[39m nextCookies } [36mfrom[39m [32m"next/headers"[39m[0m
+[0m [90m 3 |[39m[0m
+[0m [90m 4 |[39m [36mexport[39m [36mconst[39m getAuthHeaders [33m=[39m [36masync[39m ()[33m:[39m [33mPromise[39m[33m<[39m[0m
+
+You're importing a component that needs "server-only". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+
+
+
+
+
+./src/lib/data
+Invalid import
+'server-only' cannot be imported from a Client Component module. It should only be used from a Server Component.
+The error was caused by importing 'src/lib/data'
+
+
+
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 671ms
+ GET /dk/products/custom-2 500 in 1824ms
+ ⨯ ./src/lib/data/cookies.ts:2:1
+Ecmascript file had an error
+[0m [90m 1 |[39m [36mimport[39m [32m"server-only"[39m[0m
+[0m[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m { cookies [36mas[39m nextCookies } [36mfrom[39m [32m"next/headers"[39m[0m
+[0m [90m   |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[0m
+[0m [90m 3 |[39m[0m
+[0m [90m 4 |[39m [36mexport[39m [36mconst[39m getAuthHeaders [33m=[39m [36masync[39m ()[33m:[39m [33mPromise[39m[33m<[39m[0m
+[0m [90m 5 |[39m   { authorization[33m:[39m string } [33m|[39m {}[0m
+
+You're importing a component that needs "next/headers". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+
+
+
+
+
+./src/lib/data/cookies.ts:1:1
+Ecmascript file had an error
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [32m"server-only"[39m[0m
+[0m [90m   |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[0m
+[0m [90m 2 |[39m [36mimport[39m { cookies [36mas[39m nextCookies } [36mfrom[39m [32m"next/headers"[39m[0m
+[0m [90m 3 |[39m[0m
+[0m [90m 4 |[39m [36mexport[39m [36mconst[39m getAuthHeaders [33m=[39m [36masync[39m ()[33m:[39m [33mPromise[39m[33m<[39m[0m
+
+You're importing a component that needs "server-only". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+
+
+
+
+
+./src/lib/data
+Invalid import
+'server-only' cannot be imported from a Client Component module. It should only be used from a Server Component.
+The error was caused by importing 'src/lib/data'
+
+
+
+ GET /dk/products/custom-2 500 in 17ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 500 in 62ms
+ ⨯ ./src/lib/data/cookies.ts:2:1
+Ecmascript file had an error
+[0m [90m 1 |[39m [36mimport[39m [32m"server-only"[39m[0m
+[0m[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m { cookies [36mas[39m nextCookies } [36mfrom[39m [32m"next/headers"[39m[0m
+[0m [90m   |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[0m
+[0m [90m 3 |[39m[0m
+[0m [90m 4 |[39m [36mexport[39m [36mconst[39m getAuthHeaders [33m=[39m [36masync[39m ()[33m:[39m [33mPromise[39m[33m<[39m[0m
+[0m [90m 5 |[39m   { authorization[33m:[39m string } [33m|[39m {}[0m
+
+You're importing a component that needs "next/headers". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+
+
+
+
+
+./src/lib/data/cookies.ts:1:1
+Ecmascript file had an error
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [32m"server-only"[39m[0m
+[0m [90m   |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[0m
+[0m [90m 2 |[39m [36mimport[39m { cookies [36mas[39m nextCookies } [36mfrom[39m [32m"next/headers"[39m[0m
+[0m [90m 3 |[39m[0m
+[0m [90m 4 |[39m [36mexport[39m [36mconst[39m getAuthHeaders [33m=[39m [36masync[39m ()[33m:[39m [33mPromise[39m[33m<[39m[0m
+
+You're importing a component that needs "server-only". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+
+
+
+
+
+./src/lib/data
+Invalid import
+'server-only' cannot be imported from a Client Component module. It should only be used from a Server Component.
+The error was caused by importing 'src/lib/data'
+
+
+
+ GET /dk/products/custom-2 500 in 59ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 500 in 60ms
+ ⨯ ./src/lib/data/cookies.ts:2:1
+Ecmascript file had an error
+[0m [90m 1 |[39m [36mimport[39m [32m"server-only"[39m[0m
+[0m[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m { cookies [36mas[39m nextCookies } [36mfrom[39m [32m"next/headers"[39m[0m
+[0m [90m   |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[0m
+[0m [90m 3 |[39m[0m
+[0m [90m 4 |[39m [36mexport[39m [36mconst[39m getAuthHeaders [33m=[39m [36masync[39m ()[33m:[39m [33mPromise[39m[33m<[39m[0m
+[0m [90m 5 |[39m   { authorization[33m:[39m string } [33m|[39m {}[0m
+
+You're importing a component that needs "next/headers". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+
+
+
+
+
+./src/lib/data/cookies.ts:1:1
+Ecmascript file had an error
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [32m"server-only"[39m[0m
+[0m [90m   |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[0m
+[0m [90m 2 |[39m [36mimport[39m { cookies [36mas[39m nextCookies } [36mfrom[39m [32m"next/headers"[39m[0m
+[0m [90m 3 |[39m[0m
+[0m [90m 4 |[39m [36mexport[39m [36mconst[39m getAuthHeaders [33m=[39m [36masync[39m ()[33m:[39m [33mPromise[39m[33m<[39m[0m
+
+You're importing a component that needs "server-only". That only works in a Server Component which is not supported in the pages/ directory. Read more: https://nextjs.org/docs/app/building-your-application/rendering/server-components
+
+
+
+
+
+./src/lib/data
+Invalid import
+'server-only' cannot be imported from a Client Component module. It should only be used from a Server Component.
+The error was caused by importing 'src/lib/data'
+
+
+
+ GET /dk/products/custom-2 500 in 29ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 500 in 49ms
+ GET /dk/store 500 in 39ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 500 in 44ms
