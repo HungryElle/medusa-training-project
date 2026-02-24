@@ -1,38 +1,11 @@
 import { cookies } from "next/headers"
 import { redirect } from "next/navigation"
-import { sdk } from "@/lib/medusa"
 import { logout } from "./actions/auth"
 import OrdersTable from "@/components/orders-table"
+import { getOrders } from "@/lib/data/orders"
 
-async function getOrders(token: string) {
-  try {
-    const res = await sdk.client.fetch<{ orders: any[] }>(`/admin/orders`, {
-      method: "GET",
-      query: {
-        fields: "id,display_id,created_at,email,customer_id,status,items.*"
-      },
-      headers: {
-        Authorization: `Bearer ${token}`
-      }
-    })
-    return res.orders
-  } catch (error) {
-    console.error("Error fetching orders", error)
-    return []
-  }
-}
-
-export default async function OrdersPage() {
-  const cookieStore = await cookies()
-  const token = cookieStore.get("admin_token")?.value
-
-  if (!token) {
-    redirect("/login")
-  }
-
-  const allOrders = await getOrders(token)
-
-  const displayOrders = allOrders
+export function formatOrders(allOrders: any[]) {
+  return allOrders
     .filter((order) =>
       order.items?.some((item: any) => item?.metadata?.design_file_id)
     )
@@ -52,6 +25,18 @@ export default async function OrdersPage() {
         image_url: personalizeItem?.metadata?.design_preview_url || "N/A",
       }
     })
+}
+
+export default async function OrdersPage() {
+  const cookieStore = await cookies()
+  const token = cookieStore.get("admin_token")?.value
+
+  if (!token) {
+    redirect("/login")
+  }
+
+  const allOrders = await getOrders(token)
+  const displayOrders = formatOrders(allOrders)
 
   return (
     <div className="min-h-screen bg-gray-50 p-8 text-black">

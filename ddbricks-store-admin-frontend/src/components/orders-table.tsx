@@ -4,7 +4,10 @@ import { logout } from "@/app/actions/auth"
 
 export default function OrdersTable({ orders }: { orders: any[] }) {
     console.log("Orders received in Client Component:", orders)
-    console.log("Image", orders[0].metadata?.design_file_id)
+
+    if (orders.length > 0) {
+        console.log("Image", orders[0].image)
+    }
 
     return (
         <table className="min-w-full divide-y divide-gray-200">

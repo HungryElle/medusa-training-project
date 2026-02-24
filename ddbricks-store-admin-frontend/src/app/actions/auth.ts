@@ -2,6 +2,7 @@
 
 import { cookies } from "next/headers"
 import { sdk } from "@/lib/medusa"
+import { HttpTypes } from "@medusajs/types"
 
 export async function login(formData: FormData) {
     const email = formData.get("email") as string
@@ -25,13 +26,26 @@ export async function login(formData: FormData) {
                 sameSite: "lax",
                 secure: process.env.NODE_ENV === "production",
             })
-            return { success: true }
+            return { success: true, token, res }
         }
     } catch (error: any) {
         return { error: error.message || "Invalid credentials." }
     }
 
     return { error: "Unknown error occurred." }
+}
+
+export async function getStoreId(token: string) {
+
+    const res = await sdk.client.fetch<{ user: any }>("/admin/users/me", {
+        method: "GET",
+        headers: {
+            Authorization: `Bearer ${token}`
+        }
+    })
+    console.log(res)
+    const store_id = res.user.metadata?.store_id
+    return res
 }
 
 export async function logout() {

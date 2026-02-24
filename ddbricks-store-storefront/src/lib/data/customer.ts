@@ -139,6 +139,11 @@ export async function login(_currentState: unknown, formData: FormData) {
 
         const customerCacheTag = await getCacheTag("customers")
         revalidateTag(customerCacheTag)
+
+        const { customer } = await sdk.store.customer.retrieve()
+        console.log("customer", customer)
+        return customer
+
       })
   } catch (error: any) {
     const customer = await retrieveCustomerLoginStatus()
@@ -287,4 +292,18 @@ export const updateCustomerAddress = async (
     .catch((err) => {
       return { success: false, error: err.toString() }
     })
+}
+
+export const getCustomerGroups = async () => {
+  const headers = {
+    ...(await getAuthHeaders()),
+  }
+
+  return sdk.admin.customer.list({
+    fields: "id,*groups"
+  })
+    .then(({ customers, count, limit, offset }) => {
+      console.log(customers)
+    })
+
 }
